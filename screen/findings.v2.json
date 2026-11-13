@@ -1,0 +1,212 @@
+{
+  "schema_version": "2.0",
+  "paper_id": "10.1021--acs.est.6c01112",
+  "run_id": "r_rng_3a77370b841ea9c8",
+  "paper_metadata": {
+    "authors": "Esaú De la Vega-Camarillo, Jorge Arreola-Vargas, Sanjay Antony-Babu, Saurav Kumar Mathur, Joshua Andrew Santos, Won Bo Shim",
+    "journal": "Environmental Science & Technology",
+    "year": 2026,
+    "doi": "10.1021/acs.est.6c01112",
+    "journal_normalized": "Environmental Science & Technology",
+    "authors_list": [
+      {
+        "given": "Esaú De la",
+        "family": "Vega-Camarillo",
+        "full": "Esaú De la Vega-Camarillo"
+      },
+      {
+        "given": "Jorge",
+        "family": "Arreola-Vargas",
+        "full": "Jorge Arreola-Vargas"
+      },
+      {
+        "given": "Sanjay",
+        "family": "Antony-Babu",
+        "full": "Sanjay Antony-Babu"
+      },
+      {
+        "given": "Saurav Kumar",
+        "family": "Mathur",
+        "full": "Saurav Kumar Mathur"
+      },
+      {
+        "given": "Joshua Andrew",
+        "family": "Santos",
+        "full": "Joshua Andrew Santos"
+      },
+      {
+        "given": "Won Bo",
+        "family": "Shim",
+        "full": "Won Bo Shim"
+      }
+    ],
+    "metadata_status": "offline"
+  },
+  "findings": [
+    {
+      "slug": "rng_s_es6c01112_si_002_table_s12_predic_numpy_legacy_42",
+      "producer": "rng_track",
+      "technique": "no_tool_exists",
+      "computed_by": "deterministic_track",
+      "title": "es6c01112_si_002.xlsx sheet Table S12 - Predictions, column 'Residual': 27 values reprodu…",
+      "description": "es6c01112_si_002.xlsx sheet Table S12 - Predictions, column 'Residual': 27 values in 1 block(s) equal, point for point, in the order the values are stored, an affine image of the draws a NumPy generator emits after np.random.seed(42) (largest residual 1.8e-04 of the value range; a chance match this close is expected about 10^-66 times across the whole search). An innocent explanation exists when the figure shows simulated or illustrative data: check whether the paper says so before reading it as measured data.",
+      "location": "es6c01112_si_002.xlsx sheet Table S12 - Predictions, column 'Residual', cells E4:E30",
+      "outcome": "problem",
+      "provisional_severity": 3,
+      "severity_is_provisional": true,
+      "impossible": false,
+      "quarantined": true,
+      "quarantine_reason": "rngdetect: a new deterministic detector. A match shows that these values equal the output of a seeded random-number generator; it does not show that the paper presents them as measured data (simulation and illustration figures are legitimate). Synthetic benchmark 18/18, but precision on real papers is not yet measured, so read the figure and its caption before treating this as evidence.",
+      "inputs": {
+        "file": "es6c01112_si_002.xlsx",
+        "page": null,
+        "generator": "numpy_legacy:normal:even",
+        "seed": 42,
+        "stream_position": 0,
+        "n_values": 27,
+        "n_blocks": 1,
+        "match_kind": "ordered",
+        "tier": 1,
+        "excess_bits": 218.5,
+        "log10_chance": -65.8,
+        "sheet": "Table S12 - Predictions",
+        "column": "Residual",
+        "cells": [
+          "E4:E30"
+        ],
+        "cells_exact": true
+      },
+      "reported": {
+        "observed_first_values": [
+          -3.48,
+          0.97,
+          -4.53,
+          -10.66,
+          1.64,
+          1.64,
+          -11.05,
+          -5.37,
+          3.29,
+          -3.8,
+          3.24,
+          3.26,
+          -1.69,
+          13.39,
+          12.07,
+          3.94,
+          7.09,
+          -2.2,
+          6.36,
+          9.89
+        ],
+        "units": "source coordinates"
+      },
+      "computed": {
+        "generated_first_values": [
+          -3.47594,
+          0.968464,
+          -4.532654,
+          -10.659429,
+          1.63962,
+          1.639505,
+          -11.052671,
+          -5.370794,
+          3.286702,
+          -3.796829,
+          3.244309,
+          3.260492,
+          -1.692855,
+          13.39233,
+          12.073925,
+          3.936329,
+          7.089818,
+          -2.1988,
+          6.356242,
+          9.885846
+        ],
+        "blocks": [
+          {
+            "tier": 1,
+            "kind": "ordered",
+            "generator": "numpy_legacy:normal:even",
+            "seed": 42,
+            "offset": 0,
+            "n": 27,
+            "obs_start": 0,
+            "obs_end": 27,
+            "axis": "column",
+            "family": "Residual",
+            "scope": "family",
+            "role_hint": "data",
+            "rel_resid": 0.00017718851527428575,
+            "excess_bits": 218.4842589105669,
+            "log10_chance": -65.7703155124961,
+            "loc": null,
+            "scale": null,
+            "a": 0.0007107794597391859,
+            "b": -6.999298287005104,
+            "max_abs_resid": 0.004330487313303544,
+            "tolerance": 0.05000000005000001,
+            "kit_block": "F1B1",
+            "clipped_indices": [],
+            "replay_params": {
+              "a": 0.0,
+              "b": -7.0,
+              "decimals": 0,
+              "form": "a + b * draw",
+              "printed_as": "round",
+              "clipped_at_bound": 0,
+              "misses_printed_precision_by_steps": null
+            }
+          }
+        ],
+        "n_blocks_not_listed": 0,
+        "replay": "# ---- numpy_legacy, seed 42: 1 matched block(s) ----\nimport numpy as np\nnp.random.seed(42)\n# stream position 0: sheet Table S12 - Predictions Residual axis column [family] obs[0:27] (source coordinate units; tier 1, n=27, max|resid|=4.33e-03)\nnp.random.normal(0.000710779, 6.9993, 27)  # axis runs opposite to the draws (e.g. PDF y grows downward)\n",
+        "replay_kit": {
+          "dir": "forensic_review_rng/replay",
+          "blocks": [
+            "F1B1"
+          ],
+          "all_reproduced": true,
+          "python": "27 of 27 claimed values reproduced.",
+          "r": null,
+          "octave": null,
+          "not_replayable": []
+        }
+      },
+      "anchors": [
+        {
+          "kind": "table_cell",
+          "file": "supplementary/es6c01112_si_002.xlsx",
+          "cells": [
+            "E4:E30"
+          ],
+          "label": "Residual",
+          "approximate": false,
+          "sheet": "Table S12 - Predictions"
+        }
+      ],
+      "notes": "Reproduce with: rngdetect screen 'es6c01112_si_002.xlsx' (rngdetect 0.1.0, code b9daa1589c91e7f3). The replay in `computed.replay` regenerates the matched values; `computed.blocks` lists every matched block. Matched cells are listed per block in `anchors` (file supplementary/es6c01112_si_002.xlsx, sheet 'Table S12 - Predictions').",
+      "reproduction_kind": "no_command_applies",
+      "finding_id": "f_64cb20d892eabb29",
+      "finding_id_hasher": "1",
+      "severity": 3
+    }
+  ],
+  "channels": {
+    "rng_track": {
+      "state": "ran",
+      "detail": "rngdetect 0.1.0 screened the article XML and 1 supplementary spreadsheet(s). 10.1021--acs.est.6c01112.xml: 0 table(s) with cells, 0 numeric column(s)/row(s) of 8 or more values searched; es6c01112_si_002.xlsx: 91 numeric column(s)/row(s) searched"
+    }
+  },
+  "adjudication": {
+    "ran": false
+  },
+  "provenance": {
+    "pipeline_version": "rngdetect 0.1.0 (code b9daa1589c91e7f3)",
+    "analysed_at": "2026-11-11T18:38:58+00:00",
+    "analysed_at_source": "recorded",
+    "backend": "rngdetect"
+  },
+  "paper_title": "Machine Learning-Guided Synthetic Microbial Communities Enable Functional and Sustainable Degradation of Persistent Environmental Pollutants"
+}
