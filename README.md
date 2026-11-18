@@ -298,7 +298,7 @@ Built from `compare.csv`. Generated values are shown rounded as printed. Observe
 - Why Table S12 has 27 rows and 9 strains when the text describes 135 combinations from 45 strains.
 - Why the reported Spearman and R^2 values differ from those of the 27 rows.
 - Whether any other table of the workbook comes from the same stream. The screen tested 91
-  sequences from the workbook and flagged only this column (`screen/run_meta.json`,
+  sequences from the workbook and flagged only this column (the screen's run record,
   `screen/findings.v2.json`).
 
 ## Open checks
