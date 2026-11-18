@@ -24,6 +24,10 @@ Degradation of Persistent Environmental Pollutants." *Environmental Science & Te
 [doi:10.1021/acs.est.6c01112](https://doi.org/10.1021/acs.est.6c01112) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC13173533).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table
 
 The values are in **Table S12** of the supplementary workbook `es6c01112_si_002.xlsx`, titled
@@ -388,7 +392,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgments). "This study was supported by the National Institute of Standards and Technology (NIST) project entitled “Bioenvironmental Security and Training Program” (Award number 60NANB24D118)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
